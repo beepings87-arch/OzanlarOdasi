@@ -1,0 +1,41 @@
+OZANLAR ODASI 1.0 - PYTHON KURMADAN WINDOWS EXE ALMA
+====================================================
+
+Bu pakette Windows EXE'sini GitHub'in Windows derleme sunucusunda üreten bir
+hazır iş akışı bulunur. Kendi bilgisayarına Python kurman gerekmez.
+
+GEREKENLER
+- Bir GitHub hesabı (ücretsiz hesap yeterlidir).
+- ZIP içindeki dosyaları GitHub'a yüklemek için internet bağlantısı.
+
+ADIMLAR
+1. https://github.com adresinde ücretsiz hesap aç veya giriş yap.
+2. Sağ üstteki + düğmesine basıp New repository seç.
+3. Repository name alanına OzanlarOdasi yaz.
+4. Private seçeneğini işaretle ve Create repository düğmesine bas.
+5. Yeni deponun ana sayfasında Add file > Upload files seç.
+6. ZIP'i bilgisayarında bir klasöre çıkar. İçindeki DOSYALARI ve KLASÖRLERİ
+   (Ozanlar_Odasi_1_0 klasörünün kendisini değil, içeriğini) yükleme alanına
+   sürükle. .github klasörünün de yüklendiğinden emin ol.
+7. Sayfanın altındaki Commit changes düğmesine bas.
+8. Depoda Actions sekmesini aç. İlk kullanımda iş akışını etkinleştirmek
+   istenirse onayla.
+9. Soldaki Ozanlar Odasi Windows EXE iş akışını seç.
+10. Run workflow düğmesine, ardından açılan yeşil Run workflow düğmesine bas.
+11. İşlem tamamlandığında (yeşil tik) aynı sayfada oluşan çalıştırmaya tıkla.
+12. Sayfanın altındaki Artifacts bölümünden
+    OzanlarOdasi-Windows-1.0 dosyasını indir.
+13. İndirdiğin ZIP'i aç. İçinde OzanlarOdasi.exe ve
+    OzanlarOdasi_Kurulum_1_0.exe bulunur. Kurulum dosyasına çift tıklayarak
+    programı kurabilirsin.
+
+ÖNEMLİ
+- Python yalnızca GitHub'ın geçici Windows derleme sunucusunda kurulur;
+  senin bilgisayarına Python kurulmaz.
+- Bu yöntem Windows 10/11 için derleme yapar.
+- GitHub hesabının parolasını veya doğrulama kodunu kimseyle paylaşma.
+- İlk çalıştırmada Windows SmartScreen uyarısı çıkabilir; uygulama henüz
+  kod imzalı değildir. Kaynağını kontrol etmeden uyarıyı geçme.
+- Derleme başarısız olursa Actions sayfasındaki kırmızı hata kaydının
+  ekran görüntüsünü gönder; hatayı birlikte düzeltiriz.
+- Bu iş akışı EXE'yi otomatik olarak App Store veya Google Play'e yüklemez.
